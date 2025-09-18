@@ -1,26 +1,39 @@
-<div class="app-wrapper">
-  <div class="todo-card">
-    
-    <!-- Clear button (absolute positioned) -->
-    <button id="clearAllBtn" class="clear-all">Clear</button>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <div class="todo-card">
+      
+      <!-- Clear button (absolute positioned) -->
+      <button id="clearAllBtn" class="clear-all">Clear</button>
 
-    <!-- Header always centered -->
-    <h1>My Tasks</h1>
+      <!-- Header always centered -->
+      <h1>My Tasks</h1>
 
-    <div class="input-group">
-      <input id="taskInput" type="text" placeholder="Add a task..." />
-      <button id="addBtn">Add</button>
+      <div class="input-group">
+        <input id="taskInput" type="text" placeholder="Add a task..." />
+        <button id="addBtn">Add</button>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <!-- Completed Tasks HEADER only -->
+      <div class="completed-section">
+        <h2>Completed Tasks</h2>
+      </div>
+
+      <!-- Completed tasks stack BELOW (outside the header) -->
+      <ul id="completedList"></ul>
+
     </div>
-
-    <ul id="taskList"></ul>
-
-    <!-- Completed Tasks HEADER only -->
-    <div class="completed-section">
-      <h2>Completed Tasks</h2>
-    </div>
-
-    <!-- Completed tasks stack BELOW (outside the header) -->
-    <ul id="completedList"></ul>
-
   </div>
-</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
